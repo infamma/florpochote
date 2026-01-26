@@ -1,0 +1,319 @@
+AWSTATS DATA FILE 7.7 (build 20161204)
+# If you remove this file, all statistics for date 202601 will be lost/reset.
+# Last config file used to build this data file was /etc/awstats/awstats.florpochote.tapia-dev.com.conf.
+
+# Position (offset in bytes) in this file for beginning of each section for
+# direct I/O access. If you made changes somewhere in this file, you should
+# also remove completely the MAP section (AWStats will rewrite it at next
+# update).
+BEGIN_MAP 28
+POS_GENERAL 2008                
+POS_TIME 2678                
+POS_VISITOR 3434                
+POS_DAY 4226                
+POS_DOMAIN 4378                
+POS_LOGIN 4705                
+POS_ROBOT 4860                
+POS_WORMS 5093                
+POS_EMAILSENDER 5224                
+POS_EMAILRECEIVER 5367                
+POS_SESSION 5443                
+POS_SIDER 5617                
+POS_FILETYPES 6131                
+POS_DOWNLOADS 6308                
+POS_OS 6356                
+POS_BROWSER 6510                
+POS_SCREENSIZE 6811                
+POS_UNKNOWNREFERER 6885                
+POS_UNKNOWNREFERERBROWSER 7069                
+POS_ORIGIN 7151                
+POS_SEREFERRALS 7286                
+POS_PAGEREFS 7430                
+POS_SEARCHWORDS 7578                
+POS_KEYWORDS 7730                
+POS_MISC 2342                
+POS_ERRORS 7789                
+POS_CLUSTER 4561                
+POS_SIDER_404 7932                
+END_MAP
+
+# LastLine    = Date of last record processed - Last record line number in last log - Last record offset in last log - Last record signature value
+# FirstTime   = Date of first visit for history file
+# LastTime    = Date of last visit for history file
+# LastUpdate  = Date of last update - Nb of parsed records - Nb of parsed old records - Nb of parsed new records - Nb of parsed corrupted - Nb of parsed dropped
+# TotalVisits = Number of visits
+# TotalUnique = Number of unique visitors
+# MonthHostsKnown   = Number of hosts known
+# MonthHostsUnKnown = Number of hosts unknown
+BEGIN_GENERAL 8
+LastLine 20260121043755 380 137038 0
+FirstTime 20260120031435
+LastTime 20260120204503
+LastUpdate 20260121044927 380 0 380 0 0
+TotalVisits 20                  
+TotalUnique 18                  
+MonthHostsKnown 0                   
+MonthHostsUnknown 18                  
+END_GENERAL
+
+# Misc ID - Pages - Hits - Bandwidth
+BEGIN_MISC 10
+RealPlayerSupport 0 0 0
+PDFSupport 0 0 0
+DirectorSupport 0 0 0
+JavaEnabled 0 0 0
+FlashSupport 0 0 0
+WindowsMediaPlayerSupport 0 0 0
+AddToFavourites 0 8 0
+QuickTimeSupport 0 0 0
+TotalMisc 0 0 0
+JavascriptDisabled 0 0 0
+END_MISC
+
+# Hour - Pages - Hits - Bandwidth - Not viewed Pages - Not viewed Hits - Not viewed Bandwidth
+BEGIN_TIME 24
+0 0 0 0 0 0 0
+1 0 0 0 0 0 0
+2 0 0 0 0 0 0
+3 16 16 261167 30 34 395688
+4 3 5 1186791 43 96 36574180
+5 9 40 11323137 18 72 34209303
+6 0 0 0 4 4 1893199
+7 0 0 0 0 0 0
+8 0 0 0 1 1 1895000
+9 0 0 0 1 1 1892951
+10 0 0 0 0 0 0
+11 0 0 0 0 0 0
+12 7 37 8333712 1 2 1899557
+13 30 55 10210823 3 4 1274
+14 4 4 27308 0 0 0
+15 1 1 10842 4 4 26846
+16 0 0 0 0 0 0
+17 0 0 0 0 0 0
+18 0 0 0 0 0 0
+19 0 0 0 0 0 0
+20 1 1 13413 1 3 48
+21 0 0 0 0 0 0
+22 0 0 0 0 0 0
+23 0 0 0 0 0 0
+END_TIME
+
+# Host - Pages - Hits - Bandwidth - Last visit date - [Start date of last visit] - [Last page of last visit]
+# [Start date of last visit] and [Last page of last visit] are saved only if session is not finished
+# The 10 first Hits must be first (order not required for others)
+BEGIN_VISITOR 18
+190.181.153.234 38 72 11978310 20260120151805
+186.77.207.205 12 58 16689511 20260120135059
+52.49.26.250 3 11 2413939 20260120054343
+34.123.170.104 3 3 52113 20260120032042
+193.19.82.13 2 2 23349 20260120031526
+165.227.168.121 1 1 13413 20260120204503
+128.192.12.108 1 1 23349 20260120032244
+103.196.9.109 1 1 17371 20260120031625
+205.169.39.146 1 1 17384 20260120032050
+142.252.248.253 1 1 0 20260120031435
+34.122.147.229 1 1 17371 20260120031800
+34.118.26.44 1 1 17371 20260120031734
+103.4.250.139 1 1 17384 20260120032716
+34.248.137.227 1 1 10853 20260120054342
+205.169.39.68 1 1 17384 20260120031636
+152.39.180.17 1 1 17371 20260120031648
+31.97.153.61 1 1 23349 20260120031442
+103.4.250.234 1 1 17371 20260120031625
+END_VISITOR
+
+# Date - Pages - Hits - Bandwidth - Visits
+BEGIN_DAY 1
+20260120 71 159 31367193 20
+END_DAY
+
+# Domain - Pages - Hits - Bandwidth
+# The 10 first Pages must be first (order not required for others)
+BEGIN_DOMAIN 8
+ni 50 130 28667821
+us 10 10 162330
+ie 4 12 2424792
+ca 2 2 34768
+ru 2 2 23349
+de 1 1 13413
+gb 1 1 23349
+pl 1 1 17371
+END_DOMAIN
+
+# Cluster ID - Pages - Hits - Bandwidth
+BEGIN_CLUSTER 0
+END_CLUSTER
+
+# Login - Pages - Hits - Bandwidth - Last visit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_LOGIN 0
+END_LOGIN
+
+# Robot ID - Hits - Bandwidth - Last visit - Hits on robots.txt
+# The 10 first Hits must be first (order not required for others)
+BEGIN_ROBOT 3
+no_user_agent 2 180610 20260120032232 0
+robot 2 58 20260120043456 2
+checker 2 26798 20260120151706 0
+END_ROBOT
+
+# Worm ID - Hits - Bandwidth - Last visit
+# The 5 first Hits must be first (order not required for others)
+BEGIN_WORMS 0
+END_WORMS
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first Hits must be first (order not required for others)
+BEGIN_EMAILSENDER 0
+END_EMAILSENDER
+
+# EMail - Hits - Bandwidth - Last visit
+# The 20 first hits must be first (order not required for others)
+BEGIN_EMAILRECEIVER 0
+END_EMAILRECEIVER
+
+# Session range - Number of visits
+BEGIN_SESSION 4
+1h+ 1
+2mn-5mn 3
+5mn-15mn 1
+0s-30s 15
+END_SESSION
+
+# URL - Pages - Bandwidth - Entry - Exit
+# The 10 first Pages must be first (order not required for others)
+BEGIN_SIDER 16
+/ 41 534601 20 19
+/reservar 5 28535 0 0
+/galerias 4 14009 0 0
+/fix-storage 3 657 0 1
+/p/nosotros 3 10952 0 0
+/admin/services 2 6540 0 0
+/p/clientes 2 7976 0 0
+/admin/pages/3/edit 2 13990 0 0
+/admin/pages 2 6298 0 0
+/admin/dashboard 1 2255 0 0
+/admin/posts 1 3450 0 0
+/admin/galleries 1 3223 0 0
+/p/ubicanos 1 3218 0 0
+/admin/settings 1 2755 0 0
+/login 1 1132 0 0
+/galerias/productos 1 3645 0 0
+END_SIDER
+
+# Files type - Hits - Bandwidth - Bandwidth without compression - Bandwidth after compression
+BEGIN_FILETYPES 6
+jpg 58 19312327 0 0
+html 41 534601 0 0
+Unknown 30 108635 0 0
+css 5 40888 0 0
+js 5 149579 0 0
+png 20 11221163 0 0
+END_FILETYPES
+
+# Downloads - Hits - Bandwidth
+BEGIN_DOWNLOADS 0
+END_DOWNLOADS
+
+# OS ID - Hits
+BEGIN_OS ID - Hits - Pages 7
+linux 17 9
+win7 2 2
+macosx 1 1
+Unknown 1 1
+ios_iphone 4 4
+linuxandroid 26 5
+win10 108 49
+END_OS
+
+# Browser ID - Hits - Pages
+BEGIN_BROWSER 13
+chrome142.0.0.0 1 1
+chrome134.0.6998.35 1 1
+safari10.0 1 1
+mozilla 1 1
+chrome125.0.0.0 4 4
+firefox83.0 2 2
+chrome116.0.0.0 1 1
+chrome108.0.0.0 2 2
+chrome132.0.0.0 10 2
+chrome144.0.0.0 130 50
+safari 3 3
+chrome126.0.6478.107 1 1
+chrome83.0.4103.61 2 2
+END_BROWSER
+
+# Screen size - Hits
+BEGIN_SCREENSIZE 0
+END_SCREENSIZE
+
+# Unknown referer OS - Last visit date
+BEGIN_UNKNOWNREFERER 1
+Mozilla/5.0_(compatible;_UGAResearchAgent/1.0;_Please_visit:_NISLabUGA.github.io) 20260120032244
+END_UNKNOWNREFERER
+
+# Unknown referer Browser - Last visit date
+BEGIN_UNKNOWNREFERERBROWSER 0
+END_UNKNOWNREFERERBROWSER
+
+# Origin - Pages - Hits 
+BEGIN_ORIGIN 6
+From0 38 40
+From1 0 0
+From2 0 0
+From3 0 0
+From4 33 119
+From5 0 0
+END_ORIGIN
+
+# Search engine referers ID - Pages - Hits
+BEGIN_SEREFERRALS 0
+END_SEREFERRALS
+
+# External page referers - Pages - Hits
+# The 10 first Pages must be first (order not required for others)
+BEGIN_PAGEREFS 0
+END_PAGEREFS
+
+# Search keyphrases - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_SEARCHWORDS 0
+END_SEARCHWORDS
+
+# Search keywords - Number of search
+# The 10 first number of search must be first (order not required for others)
+BEGIN_KEYWORDS 0
+END_KEYWORDS
+
+# Errors - Hits - Bandwidth
+BEGIN_ERRORS 5
+302 3 1274
+500 55 78087870
+301 24 843
+403 17 269616
+404 105 220929
+END_ERRORS
+
+# URL with 404 errors - Hits - Last URL referrer
+BEGIN_SIDER_404 20
+/storage/services/KtgTocDDAD3Z0sJ9fDetuo3NIsNf2xywRz8VvHk0.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/VyVjCucU7ruzaWTUPy3uYSHeV1RhLK64x41Whp4d.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/EaEcgimnZi4GcJ0Oy8uCFE6pchS1c7mnFljpz3f3.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/services/Btz0JFVCoC8yViBxA3FVpYmmIduHdmW3ccmhjyGq.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/services/DjOXKeBpnCWZofIy4y6vays1dafBwe2xb6KToDMI.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/1Va2kyMibr6M12dSEJBJmddA8WI6ebVBAN089i7H.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/site/baQz8Qo7ugiDfzDeodMjGGFCoUm07mGevCCgYpfc.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/services/R6ipYZkK4KgfKl8Br4KRm0DKrhsiFiXvaWga4mU4.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/YQaspjmSymguqZrCnG9dyfhbztVcTQEN062JqE62.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/ITp8ZIxJphc646S09hYs3rZy85kX737ENiEkbr6F.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/services/4SL9YwIlMYoXB1orXzmlsFVz5jhepeTZxWpTLJk6.png 6 https://www.florpochote.tapia-dev.com/
+/https%3A/fonts.googleapis.com/css%3Ffamily%3DOpen%2BSans%3A400%2C700%7CRoboto%3A400%2C700 1 -
+/https%3A/fonts.googleapis.com/https%3A/fonts.googleapis.com/css%3Ffamily%3DOpen%2BSans%3A400%2C700%7CRoboto%3A400%2C700 1 -
+/storage/posts/nORcOXUgPOhZUjkgIZVPUjcjrIeeqI2ZKZRjFXv3.png 6 https://www.florpochote.tapia-dev.com/
+/storage/services/gwCCA9kl8TO38kTJiH8xPQxM7KNDXzarTLP2gHrp.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/oT2TJgD8EiRak6tCroZZPXNjAEV4gexzHP82yq2E.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/D4ROtAKwVbAVdZR3PqSe51GYiHngAXaJYp7Vs8c2.jpg 6 https://www.florpochote.tapia-dev.com/
+/wordpress 1 -
+/storage/posts/8yIFje9cG7LUBSYo7YhnVaUFyOEvDTpDaujR1HDO.jpg 6 https://www.florpochote.tapia-dev.com/
+/storage/posts/vbqpm6YZp3qwudRYHcGXDyE0gtmGmZC0suCTkskt.jpg 6 https://www.florpochote.tapia-dev.com/
+END_SIDER_404

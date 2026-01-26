@@ -1,0 +1,30 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/* ESTILOS PARA EL PRELOADER DE FLORES */
+#page-preloader {
+    overflow: hidden; /* Asegura que las flores no se salgan del contenedor */
+}
+
+.falling-flower {
+    position: absolute;
+    top: -10%; /* Empiezan fuera de la pantalla, arriba */
+    /* 1. AUMENTAMOS EL TAMAÑO BASE DE LAS FLORES */
+    width: 35px; 
+    height: 35px;
+    background-image: url('../../public/images/flor.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    /* 2. AUMENTAMOS LA DURACIÓN PARA UNA CAÍDA MÁS LENTA Y SUAVE */
+    animation: fall 2.5s linear forwards; 
+    will-change: transform; /* Optimización para el navegador */
+}
+
+@keyframes fall {
+    to {
+        /* 3. ELIMINAMOS EL MOVIMIENTO HORIZONTAL (translateX) */
+        transform: translateY(110vh) rotate(720deg); 
+        opacity: 0.8;
+    }
+}
